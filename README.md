@@ -11,3 +11,4 @@ Hotel_Tarrif.java
 LOan_Approval.java
 Quadratic_Equation.java
 Warehouse.java
+SmartThermostat.java
